@@ -1,0 +1,21 @@
+
+{
+  "name": "genai-week1-assignment02",
+  "version": "1.0.0",
+  "description": "AI Interview Feedback System using LangChain and Gemini",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.0.0",
+    "@langchain/google": "^1.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "type": "module"
+}
